@@ -41,8 +41,8 @@ kotlin {
         }
     }
     sourceSets["jsMain"].dependencies {
-        implementation(npm("react-awesome-button", "6.5.1"))
-        implementation(npm("prop-types", "*"))
+        npm("react-awesome-button", "6.5.1")
+        npm("prop-types", "*")
         implementation("io.kvision:kvision:$kvisionVersion")
         implementation("io.kvision:kvision-bootstrap:$kvisionVersion")
         implementation("io.kvision:kvision-bootstrap-upload:$kvisionVersion")

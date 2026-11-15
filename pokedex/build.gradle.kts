@@ -38,9 +38,9 @@ kotlin {
     }
     sourceSets["jsMain"].dependencies {
 
-        implementation(npm("hammerjs", "2.0.8"))
-        implementation(npm("workbox-webpack-plugin", "6.5.4"))
-        implementation(npm("ur-workbox-utils", "0.1.5"))
+        npm("hammerjs", "2.0.8")
+        npm("workbox-webpack-plugin", "6.5.4")
+        npm("ur-workbox-utils", "0.1.5")
 
         implementation("io.kvision:kvision:$kvisionVersion")
         implementation("io.kvision:kvision-bootstrap:$kvisionVersion")

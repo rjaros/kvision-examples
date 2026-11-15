@@ -42,7 +42,7 @@ kotlin {
         implementation("io.kvision:kvision-toastify:$kvisionVersion")
         implementation("io.kvision:kvision-state:$kvisionVersion")
         implementation("io.kvision:kvision-rest:$kvisionVersion")
-        implementation(npm("@patternfly/patternfly", "4.80.3"))
+        npm("@patternfly/patternfly", "4.80.3")
     }
     sourceSets["jsTest"].dependencies {
         implementation(kotlin("test-js"))

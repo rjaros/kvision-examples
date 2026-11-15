@@ -42,7 +42,7 @@ kotlin {
         implementation("io.kvision:kvision-state-flow:$kvisionVersion")
         implementation("io.kvision:kvision-toastify:$kvisionVersion")
         implementation("io.kvision:kvision-rest:$kvisionVersion")
-        implementation(npm("fomantic-ui-css", "2.9.4"))
+        npm("fomantic-ui-css", "2.9.4")
     }
     sourceSets["jsTest"].dependencies {
         implementation(kotlin("test-js"))
